@@ -1,0 +1,29 @@
+@page "/ticket"
+@inject BarberShop.Services.CustomerProducer CustomerProducer
+
+<h3>Take a ticket</h3>
+
+<div class="mb-3">
+    <p>Last ticket: <strong>@LastTicketDisplay</strong></p>
+    <button class="btn btn-primary" @onclick="TakeTicket">Take Ticket</button>
+</div>
+
+@code {
+    // simple in-memory, thread-safe ascending ticket counter
+    private static int _currentTicket;
+    private string LastTicketDisplay = "none";
+
+    private void TakeTicket()
+    {
+        var ticketNumber = System.Threading.Interlocked.Increment(ref _currentTicket);
+        var request = new BarberShop.Models.CustomerRequest
+        {
+            // Use the ticket number instead of a name for now
+            Name = $"Ticket {ticketNumber}"
+        };
+
+        CustomerProducer.Publish(request);
+
+        LastTicketDisplay = request.Name!;
+    }
+}

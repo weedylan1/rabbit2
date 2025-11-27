@@ -1,0 +1,158 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|c:\\users\\dan campbell\\source\\repos\\weedylan1\\rabbit1\\barbershop\\services\\rabbitmqconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|solutionrelative:barbershop\\services\\rabbitmqconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|c:\\users\\dan campbell\\source\\repos\\weedylan1\\rabbit1\\barbershop\\services\\barbershopstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|solutionrelative:barbershop\\services\\barbershopstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|c:\\users\\dan campbell\\source\\repos\\weedylan1\\rabbit1\\barbershop\\services\\barberqueueprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|solutionrelative:barbershop\\services\\barberqueueprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|c:\\users\\dan campbell\\source\\repos\\weedylan1\\rabbit1\\barbershop\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|solutionrelative:barbershop\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|c:\\users\\dan campbell\\source\\repos\\weedylan1\\rabbit1\\barbershop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|solutionrelative:barbershop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|c:\\users\\dan campbell\\source\\repos\\weedylan1\\rabbit1\\barbershop\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|solutionrelative:barbershop\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\Pages\\Ticket.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Ticket.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|c:\\users\\dan campbell\\source\\repos\\weedylan1\\rabbit1\\barbershop\\pages\\_host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004A344B-5A0C-4070-B28E-DACB7B8DC759}|BarberShop\\BarberShop.csproj|solutionrelative:barbershop\\pages\\_host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "BarberShop\\Pages\\Index.razor",
+              "ToolTip": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\Pages\\Index.razor",
+              "RelativeToolTip": "BarberShop\\Pages\\Index.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T15:50:07.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ticket.razor",
+              "DocumentMoniker": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\Pages\\Ticket.razor",
+              "RelativeDocumentMoniker": "Pages\\Ticket.razor",
+              "ToolTip": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\Pages\\Ticket.razor",
+              "RelativeToolTip": "Pages\\Ticket.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T15:48:01.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RabbitMqConnection.cs",
+              "DocumentMoniker": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\Services\\RabbitMqConnection.cs",
+              "RelativeDocumentMoniker": "BarberShop\\Services\\RabbitMqConnection.cs",
+              "ToolTip": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\Services\\RabbitMqConnection.cs",
+              "RelativeToolTip": "BarberShop\\Services\\RabbitMqConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:55:50.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Host.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\Pages\\_Host.cshtml",
+              "RelativeDocumentMoniker": "BarberShop\\Pages\\_Host.cshtml",
+              "ToolTip": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\Pages\\_Host.cshtml",
+              "RelativeToolTip": "BarberShop\\Pages\\_Host.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T12:53:06.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BarberShopState.cs",
+              "DocumentMoniker": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\Services\\BarberShopState.cs",
+              "RelativeDocumentMoniker": "BarberShop\\Services\\BarberShopState.cs",
+              "ToolTip": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\Services\\BarberShopState.cs",
+              "RelativeToolTip": "BarberShop\\Services\\BarberShopState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:41:11.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BarberQueueProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\Services\\BarberQueueProcessor.cs",
+              "RelativeDocumentMoniker": "BarberShop\\Services\\BarberQueueProcessor.cs",
+              "ToolTip": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\Services\\BarberQueueProcessor.cs",
+              "RelativeToolTip": "BarberShop\\Services\\BarberQueueProcessor.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAwwGoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:39:20.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\Program.cs",
+              "RelativeDocumentMoniker": "BarberShop\\Program.cs",
+              "ToolTip": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\Program.cs",
+              "RelativeToolTip": "BarberShop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:37:44.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\App.razor",
+              "RelativeDocumentMoniker": "BarberShop\\App.razor",
+              "ToolTip": "C:\\Users\\Dan Campbell\\source\\repos\\weedylan1\\rabbit1\\BarberShop\\App.razor",
+              "RelativeToolTip": "BarberShop\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T12:35:39.995Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
